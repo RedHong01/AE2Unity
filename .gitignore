@@ -15,3 +15,8 @@ UserSettings/
 
 # AEBridge runtime queue data belongs in the consuming Unity project, not this package repo.
 .ae2unitybridge/
+
+# Made again by the tools, or by macOS and Windows themselves.
+._*
+desktop.ini
+node_modules/
